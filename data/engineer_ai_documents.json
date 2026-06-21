@@ -1,0 +1,123 @@
+[
+  {
+    "institucion": "Universidad Futuro Digital",
+    "carrera": "Engineer AI",
+    "duracion": "5 años",
+    "modalidad": "Presencial",
+    "ciudad": "Santiago",
+    "empleabilidad": "94%",
+    "salario_promedio": "CLP 2.500.000",
+    "proyeccion_laboral": "Alta demanda en IA Generativa, MLOps, y Arquitectura de Sistemas Inteligentes. Empresas tech nacionales e internacionales buscan perfiles con esta formación.",
+    "descripcion": "Programa pionero en Chile que combina fundamentos de ingeniería de software con especialización profunda en inteligencia artificial. Los estudiantes desarrollan habilidades en diseño de modelos, despliegue de sistemas de IA a escala y ética en algoritmos. La carrera incluye laboratorios equipados con GPUs de última generación y convenios con empresas como Google Chile y Microsoft.",
+    "malla_curricular": [
+      "Fundamentos de Programación con Python",
+      "Matemáticas para Machine Learning (Álgebra Lineal, Cálculo, Probabilidades)",
+      "Algoritmos y Estructuras de Datos",
+      "Machine Learning Supervisado y No Supervisado",
+      "Deep Learning y Redes Neuronales",
+      "Procesamiento de Lenguaje Natural (NLP)",
+      "Visión por Computadora",
+      "MLOps y Despliegue de Modelos en Producción",
+      "IA Generativa y Modelos de Difusión",
+      "Ética en Inteligencia Artificial",
+      "Sistemas RAG y Bases de Datos Vectoriales",
+      "Proyecto de Titulación en IA"
+    ]
+  },
+  {
+    "institucion": "Instituto Tecnológico Andes",
+    "carrera": "Engineer AI",
+    "duracion": "4 años",
+    "modalidad": "Híbrida",
+    "ciudad": "Valparaíso",
+    "empleabilidad": "89%",
+    "salario_promedio": "CLP 2.100.000",
+    "proyeccion_laboral": "Orientado a la industria portuaria y logística inteligente del Pacífico. Fuerte demanda en automatización industrial y análisis predictivo para empresas exportadoras.",
+    "descripcion": "Carrera de 4 años con modalidad híbrida: 3 días presenciales y 2 días online por semana. Enfocada en aplicaciones industriales de la IA, especialmente en optimización de procesos logísticos y minería de datos. Cuenta con un centro de innovación en colaboración con el Puerto de Valparaíso y empresas navieras internacionales.",
+    "malla_curricular": [
+      "Introducción a la Ciencia de Datos",
+      "Programación Orientada a Objetos para IA",
+      "Estadística Aplicada e Inferencia",
+      "Machine Learning Aplicado a Industria",
+      "Redes Neuronales y Aprendizaje Profundo",
+      "Optimización y Algoritmos Genéticos",
+      "Procesamiento de Series de Tiempo",
+      "Integración de IA con Sistemas ERP",
+      "Visión por Computadora Industrial",
+      "Seguridad en Sistemas de IA",
+      "Taller de Proyectos Industriales con IA",
+      "Práctica Profesional en Empresa Socia"
+    ]
+  },
+  {
+    "institucion": "Universidad Innovación Austral",
+    "carrera": "Engineer AI",
+    "duracion": "5 años",
+    "modalidad": "Online",
+    "ciudad": "Concepción",
+    "empleabilidad": "91%",
+    "salario_promedio": "CLP 2.300.000",
+    "proyeccion_laboral": "Fuerte posicionamiento en el sector forestal, salmonicultura y energías renovables con IA. Egresados trabajan en empresas como CMPC, AquaChile y Enel Chile.",
+    "descripcion": "Primera carrera de Engineer AI 100% online en el sur de Chile. Diseñada para profesionales que trabajan y quieren reconvertirse hacia la IA sin dejar su empleo actual. La plataforma incluye laboratorios virtuales con GPU en la nube, sesiones sincrónicas semanales y mentoría individual. Reconocida por el MINEDUC como programa innovador de educación superior a distancia.",
+    "malla_curricular": [
+      "Fundamentos de Python y Entornos de Desarrollo",
+      "Matemáticas Aplicadas al Aprendizaje Automático",
+      "Exploración y Visualización de Datos",
+      "Aprendizaje Supervisado: Regresión y Clasificación",
+      "Aprendizaje No Supervisado: Clustering y Reducción de Dimensionalidad",
+      "Deep Learning con TensorFlow y PyTorch",
+      "NLP y Transformers (BERT, GPT)",
+      "Sistemas de Recomendación con IA",
+      "Despliegue de Modelos con Docker y Kubernetes",
+      "Bases de Datos Vectoriales y Sistemas RAG",
+      "Gestión de Proyectos de IA",
+      "Seminario de Investigación en IA Aplicada"
+    ]
+  },
+  {
+    "institucion": "Centro Educativo DataPro",
+    "carrera": "Engineer AI",
+    "duracion": "3 años",
+    "modalidad": "Presencial",
+    "ciudad": "Santiago",
+    "empleabilidad": "87%",
+    "salario_promedio": "CLP 1.900.000",
+    "proyeccion_laboral": "Perfil técnico orientado a startups y scaleups tecnológicas. Alta empleabilidad en roles de Data Engineer, ML Engineer y AI Developer en el ecosistema emprendedor chileno y latinoamericano.",
+    "descripcion": "Programa intensivo de 3 años orientado a la formación acelerada de ingenieros en IA con perfil técnico práctico. No busca la profundidad académica sino la velocidad de inserción laboral. Cuenta con bootcamps mensuales, hackatones con empresas reales y un programa de pasantías garantizadas desde el segundo año. Ideal para quienes quieren entrar rápidamente al mercado laboral.",
+    "malla_curricular": [
+      "Python para Ciencia de Datos e IA",
+      "SQL Avanzado y Bases de Datos NoSQL",
+      "Análisis Exploratorio y Feature Engineering",
+      "Machine Learning con Scikit-Learn",
+      "Redes Neuronales Aplicadas",
+      "APIs REST y FastAPI para Modelos de ML",
+      "Contenedores y MLflow para Experimentos",
+      "Proyectos Prácticos con Empresas Reales",
+      "Comunicación Técnica y Presentación de Resultados"
+    ]
+  },
+  {
+    "institucion": "Academia Digital Norte",
+    "carrera": "Engineer AI",
+    "duracion": "4 años",
+    "modalidad": "Online",
+    "ciudad": "Antofagasta",
+    "empleabilidad": "90%",
+    "salario_promedio": "CLP 2.800.000",
+    "proyeccion_laboral": "Especialización única en IA para minería e industrias extractivas. Los egresados tienen acceso preferente a posiciones en BHP, Codelco, SQM y Antofagasta Minerals, donde los salarios superan el promedio nacional.",
+    "descripcion": "La única institución en el norte de Chile con carrera de Engineer AI. Desarrollada en colaboración con las principales mineras de la región, ofrece una especialización en IA aplicada a la industria extractiva: mantenimiento predictivo de maquinaria, optimización de procesos de flotación, gestión inteligente de recursos hídricos y análisis geoespacial con IA. Modalidad 100% online con visitas técnicas mensuales a faenas mineras.",
+    "malla_curricular": [
+      "Fundamentos de Programación e IA para Ingeniería",
+      "Matemáticas y Estadística para Análisis Minero",
+      "Python Científico: NumPy, Pandas, Matplotlib",
+      "Machine Learning para Mantenimiento Predictivo",
+      "Visión por Computadora para Inspección Industrial",
+      "Análisis de Series de Tiempo con Datos de Sensores IoT",
+      "Gemelos Digitales y Simulación con IA",
+      "Sistemas de Control Inteligente",
+      "IA para Sustentabilidad y Medio Ambiente",
+      "Gestión de Datos en Entornos Industriales",
+      "Proyecto de Grado: Caso Real en Industria Minera"
+    ]
+  }
+]
