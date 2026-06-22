@@ -109,6 +109,8 @@ def build_chunks_from_institution(data: dict, doc_index: int) -> List[Chunk]:
         chunk = Chunk(
             chunk_id=f"doc_{doc_index}_chunk_{chunk_idx}",
             institucion=data["institucion"],
+            ciudad=data["ciudad"],
+            modalidad=data["modalidad"],
             contenido=content,
         )
         chunks.append(chunk)

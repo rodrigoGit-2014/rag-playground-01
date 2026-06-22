@@ -63,16 +63,22 @@ def sample_chunks():
         RetrievedChunk(
             chunk_id="doc_0_chunk_0",
             institucion="Universidad Test",
+            ciudad="Santiago",
+            modalidad="Online",
             contenido="Institución: Universidad Test\nModalidad: Online\nCiudad: Santiago",
             score=0.1,
         ),
         RetrievedChunk(
             chunk_id="doc_0_chunk_1",
             institucion="Universidad Test",
+            ciudad="Santiago",
+            modalidad="Online",
             contenido="Empleabilidad: 90%\nSalario Promedio: CLP 2.000.000",
             score=0.2,
         ),
     ]
+
+
 
 
 # ─── Tests: Conversión a Texto ────────────────────────────────────────────────
@@ -146,6 +152,8 @@ class TestChunking:
         chunks = build_chunks_from_institution(sample_institution, doc_index=2)
         for chunk in chunks:
             assert chunk.institucion == "Universidad Test"
+            assert chunk.ciudad == "Santiago"
+            assert chunk.modalidad == "Online"
             assert chunk.chunk_id.startswith("doc_2_")
             assert isinstance(chunk.contenido, str)
             assert len(chunk.contenido) > 0
@@ -195,6 +203,8 @@ class TestPromptBuilding:
             RetrievedChunk(
                 chunk_id=f"doc_{i}_chunk_0",
                 institucion=f"Universidad {i}",
+                ciudad="Santiago",
+                modalidad="Online",
                 contenido=f"Contenido de la institución {i}",
                 score=0.1 * i,
             )
@@ -203,6 +213,32 @@ class TestPromptBuilding:
         prompt = build_augmented_prompt("pregunta", chunks)
         for i in range(3):
             assert f"Universidad {i}" in prompt
+
+
+# ─── Tests: Detección de Filtros (RAG Híbrido) ───────────────────────────────
+
+class TestMetadataFilter:
+    def test_detects_city_in_question(self):
+        from app.retrieval import _detect_metadata_filter
+        result = _detect_metadata_filter("¿Qué instituciones hay en Valparaíso?")
+        assert result is not None
+        assert result.get("ciudad") == "Valparaíso"
+
+    def test_detects_online_modalidad(self):
+        from app.retrieval import _detect_metadata_filter
+        result = _detect_metadata_filter("¿Opciones en modalidad online?")
+        assert result is not None
+        assert result.get("modalidad") == "Online"
+
+    def test_no_filter_for_generic_question(self):
+        from app.retrieval import _detect_metadata_filter
+        result = _detect_metadata_filter("¿Cuál tiene mayor empleabilidad?")
+        assert result is None
+
+    def test_case_insensitive_city_detection(self):
+        from app.retrieval import _detect_metadata_filter
+        result = _detect_metadata_filter("quiero estudiar en VALPARAÍSO")
+        assert result is not None
 
 
 # ─── Tests: Modelos Pydantic ──────────────────────────────────────────────────

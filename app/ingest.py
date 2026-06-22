@@ -34,7 +34,7 @@ COLLECTION_NAME = "engineer_ai"
 # Es un modelo pequeño (80MB), rápido y efectivo para texto en inglés y español.
 # Genera vectores de 384 dimensiones. Descargado automáticamente de HuggingFace
 # la primera vez que se usa.
-EMBEDDING_MODEL = "all-MiniLM-L6-v2"
+EMBEDDING_MODEL = "paraphrase-multilingual-MiniLM-L12-v2"
 
 
 def print_section(title: str) -> None:
@@ -197,7 +197,17 @@ que permite búsquedas aproximadas de vecinos cercanos con O(log n) complejidad.
     # Preparamos los datos para insertar en lote.
     ids = [chunk.chunk_id for chunk in chunks]
     documents = [chunk.contenido for chunk in chunks]
-    metadatas = [{"institucion": chunk.institucion} for chunk in chunks]
+    # Guardamos ciudad y modalidad como metadatos filtrables.
+    # Esto permite RAG híbrido: buscar semánticamente Y filtrar por ciudad/modalidad
+    # cuando la pregunta lo requiere (ej: "instituciones en Valparaíso").
+    metadatas = [
+        {
+            "institucion": chunk.institucion,
+            "ciudad": chunk.ciudad,
+            "modalidad": chunk.modalidad,
+        }
+        for chunk in chunks
+    ]
     embeddings_list = embeddings.tolist()
 
     collection.add(

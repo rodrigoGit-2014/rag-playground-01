@@ -34,9 +34,14 @@ class Chunk(BaseModel):
     el modelo lo truncará. Al dividir en chunks, cada fragmento cabe perfectamente
     y además la búsqueda es más precisa: recuperamos sólo la parte relevante,
     no el documento completo.
+
+    ciudad y modalidad se guardan como metadatos en ChromaDB para permitir
+    filtros exactos (RAG híbrido) cuando la búsqueda semántica no es suficiente.
     """
     chunk_id: str
     institucion: str
+    ciudad: str
+    modalidad: str
     contenido: str
 
 
@@ -44,6 +49,8 @@ class RetrievedChunk(BaseModel):
     """Un chunk recuperado de la base de datos vectorial, con su score de similitud."""
     chunk_id: str
     institucion: str
+    ciudad: str = ""
+    modalidad: str = ""
     contenido: str
     score: float = Field(description="Distancia coseno: 0 = idéntico, 2 = opuesto. Menor = más similar.")
 
