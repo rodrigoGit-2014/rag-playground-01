@@ -16,7 +16,7 @@ from app.models import RetrievedChunk
 
 # Modelo local que usamos. Debe estar descargado en Ollama.
 # Para descargarlo: ollama pull llama3.2
-OLLAMA_MODEL = "llama3.2"
+OLLAMA_MODEL = "llama3"
 
 # La URL de Ollama. En Docker apunta al servicio; localmente es localhost.
 OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434")

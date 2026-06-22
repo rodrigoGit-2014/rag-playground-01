@@ -61,7 +61,7 @@ class QueryResponse(BaseModel):
     answer: str = Field(description="Respuesta generada por el LLM usando el contexto recuperado.")
     sources: List[str] = Field(description="Lista de instituciones usadas como fuente.")
     chunks_retrieved: int = Field(description="Número de chunks recuperados de la base vectorial.")
-    generated_with: str = Field(default="RAG + llama3.2 via Ollama")
+    generated_with: str = Field(default="RAG + llama3 via Ollama")
 
 
 class IngestStats(BaseModel):

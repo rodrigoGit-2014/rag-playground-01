@@ -228,7 +228,7 @@ class TestModels:
             sources=["Universidad X"],
             chunks_retrieved=3,
         )
-        assert response.generated_with == "RAG + llama3.2 via Ollama"
+        assert response.generated_with == "RAG + llama3 via Ollama"
         assert response.chunks_retrieved == 3
 
 
