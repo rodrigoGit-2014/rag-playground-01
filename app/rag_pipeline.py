@@ -57,9 +57,7 @@ class RAGPipeline:
             self._print_pipeline_start(question)
 
         # ── Etapa 1: Retrieval ─────────────────────────────────────────────
-        chunks: List[RetrievedChunk] = self.retriever.retrieve(
-            question, verbose=self.verbose
-        )
+        chunks: List[RetrievedChunk] = self.retriever.retrieve(question)
 
         # ── Etapa 2: Augmentation (implícita en generation.generate) ───────
         # ── Etapa 3: Generation ────────────────────────────────────────────
